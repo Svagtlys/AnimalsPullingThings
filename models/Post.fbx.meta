@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<meta id="9a9c972c-2e13-4ccc-8fd9-a6b006c8e945">
+	<meta id="9eb350ad-c1ad-43b6-912a-ca496340433c" type="group" folder="true" name="Materials">
+		<meta id="582d8aaf-b9ac-4c8b-80ac-9ecda602cdad" name="Material"/>
+	</meta>
+	<meta id="0198e97e-2683-453f-b853-394ca78cf8fb" type="group" folder="true" name="Meshes">
+		<meta id="0a6c7921-2ac1-4408-9a7c-7191caf13710" name="Post_Material"/>
+	</meta>
+	<meta id="0e8929c8-7a54-4504-a9a6-314e1edd983c" name="Prefab">
+		<meta id="d08b0b00-1059-4892-ae3d-e0f32a62845c" name="Post"/>
+	</meta>
+</meta>
+<importer type="GamCFbxImporterConfiguration">
+	<WorkFilePath value="utf8:"/>
+	<Md5Checksum value="727400a589b27f35d6f885ef739682d0"/>
+	<ModelVersion value="36"/>
+	<Scale value="0.01"/>
+	<PatchMeshOffset value="true"/>
+	<UniqueNodeName value="false"/>
+	<ImportAnimation value="false"/>
+	<IgnoreRootAnimation value="false"/>
+	<FlipXAxis value="true"/>
+	<ZUpSource value="false"/>
+	<MergeDuplicateMeshes value="true"/>
+	<GenerateLod value="false"/>
+	<OverrideExistingLod value="false"/>
+	<NodeConfig type="GenCFbxNodeConfig">
+		<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+		<ChildList>
+			<Item type="GenCFbxNodeConfig">
+				<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+				<ChildList/>
+				<NodeName value="Post"/>
+			</Item>
+		</ChildList>
+		<NodeName value="Prefab"/>
+	</NodeConfig>
+	<MaterialList>
+		<Item type="GamCDataMaterialPair">
+			<MaterialGuid value="00000000-0000-0000-0000-000000000000"/>
+			<MaterialName value="Material"/>
+		</Item>
+	</MaterialList>
+</importer>
+

@@ -1,0 +1,25 @@
+{
+    "BUILDINGS": {
+        "HITCHING_POST_NAME": "Hitching Post"
+    },
+
+    "BUILDING_DESCRIPTIONS": {
+        "HITCHING_POST_DESC": "A place to hitch animals for pulling carts and wagons"
+    },
+
+    "FUNCTIONS": {
+        "BUILDING_FUNCTION_HITCHING_POST_NAME": "Hitching Post Manager"
+    },
+
+    "FUNCTION_DESCRIPTIONS": {
+        "BUILDING_FUNCTION_HITCHING_POST_DESC": "Unlock the power of domesticated animal labor"
+    },
+
+    "UNLOCKABLES": {
+        "COMMON_STORAGE_IMPROVEMENT_NAME": "Common Storage Improvement - Hitching Posts"
+    },
+
+    "UNLOCKABLE_DESCRIPTIONS": {
+        "COMMON_STORAGE_IMPROVEMENT_DESC": "Unlocks the Hitching Post improvement for Granary and Warehouse"
+    }
+}
